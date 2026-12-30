@@ -1,5 +1,6 @@
 # Software Requirements Specification (SRS)
-**Project Title:** Reducing Hallucinations in E-Commerce Chatbots via Multi-Agent Retrieval-Augmented Generation (RAG)
+**Project Title:**
+Reducing Hallucinations in E-Commerce Chatbots via Multi-Agent Retrieval-Augmented Generation (RAG)
 
 ---
 
